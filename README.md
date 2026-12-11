@@ -1,6 +1,20 @@
 # Employee Management System
 
-A beginner-friendly Java Full Stack CRUD application built with Spring Boot, React and MySQL.
+A full-stack Employee Management System developed using Java, Spring Boot, React.js and MySQL.
+
+This application helps organizations manage employee information through a responsive dashboard and RESTful APIs.
+
+## Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React.js, JavaScript, HTML, CSS |
+| Backend | Java 17, Spring Boot |
+| Database | MySQL 8 |
+| API | REST API |
+| Build Tool | Maven |
+| API Testing | Postman |
+| Version Control | Git and GitHub |
 
 ## Features
 - Create, list, update and delete employees
@@ -16,7 +30,27 @@ A beginner-friendly Java Full Stack CRUD application built with Spring Boot, Rea
 - Postman (optional, for API testing)
 
 ## 1. Configure MySQL
-Start your MySQL Server. Open `backend/src/main/resources/application.properties` and replace `CHANGE_ME` with your local MySQL root password. Do not commit real passwords to GitHub.
+
+1. Start your MySQL Server.
+2. Open MySQL Workbench.
+3. Create the database by running:
+
+   CREATE DATABASE employee_management;
+
+4. Open the backend configuration file:
+   `backend/src/main/resources/application.properties`
+
+5. Configure your database credentials using environment variables.
+
+The application reads:
+- DB_USERNAME: MySQL username (defaults to root)
+- DB_PASSWORD: Your local MySQL password
+
+For Windows PowerShell, set the password in the backend terminal:
+
+    $env:DB_PASSWORD="your_mysql_password"
+
+Do not upload your actual database password to GitHub.
 
 The database `employee_management` is created automatically by the JDBC URL if the MySQL user has permission. You can also run `database/employee_management.sql` in MySQL Workbench.
 
@@ -71,3 +105,9 @@ Keep the backend and MySQL running while using the frontend.
 
 ## Important learning note
 This starter project is a monolithic Spring Boot application using controller, service, repository and entity layers. It does not implement microservices or authentication. Add those only after understanding and testing the CRUD flow.
+
+## Author
+
+Vimal
+
+GitHub: https://github.com/vimal1829
